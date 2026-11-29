@@ -1,0 +1,68 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
+  background: #5747d7;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  color: #24213b;
+  background:
+    radial-gradient(ellipse at 10% 12%, rgba(128, 103, 255, 0.88), transparent 39%),
+    radial-gradient(ellipse at 86% 28%, rgba(117, 92, 228, 0.72), transparent 36%),
+    linear-gradient(135deg, #5c4bd9 0%, #7356d9 48%, #5744c4 100%);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+::selection {
+  color: white;
+  background: #7762e8;
+}
+
+.float-in {
+  animation: float-in 460ms cubic-bezier(0.2, 0.75, 0.3, 1) both;
+}
+
+@keyframes float-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
